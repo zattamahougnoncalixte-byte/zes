@@ -60,3 +60,4 @@ def aire(a, b, c):
 aire_ABCD = aire(zA, zB, zD)
 
 print(f"L'aire du quadrilatere ABCD est donc : {aire_ABCD:.2f}")
+Revise le Jour 3
